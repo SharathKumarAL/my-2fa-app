@@ -1,0 +1,5 @@
+/vendor/
+/data/
+.env
+.env.*
+!.env.example
